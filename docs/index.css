@@ -26,7 +26,11 @@ body a:active {
   color: teal;
 }
 
-#mnt-period {
+.mnt-desc-notice {
+  color: crimson;
+}
+
+.mnt-period {
   margin-left: 2%;
 }
 
